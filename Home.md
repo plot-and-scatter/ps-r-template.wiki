@@ -10,4 +10,5 @@ This wiki will contain general information on programming in R.
 * [The R Inferno](http://www.burns-stat.com/pages/Tutor/R_inferno.pdf) (PDF)
 * [aRrgh: a newcomer’s (angry) guide to R](http://arrgh.tim-smith.us)
 * [R, the master troll of statistical languages](http://www.talyarkoni.org/blog/2012/06/08/r-the-master-troll-of-statistical-languages/) ([Hacker news thread on this article](https://news.ycombinator.com/item?id=11112763))
-* [Advanced R](http://adv-r.had.co.nz) Hadley Wickham's guide
+* [Advanced R](http://adv-r.had.co.nz)
+* [R for Data Science](http://r4ds.had.co.nz)
