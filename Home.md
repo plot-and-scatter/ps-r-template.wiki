@@ -12,3 +12,7 @@ This wiki will contain general information on programming in R.
 * [R, the master troll of statistical languages](http://www.talyarkoni.org/blog/2012/06/08/r-the-master-troll-of-statistical-languages/) ([Hacker news thread on this article](https://news.ycombinator.com/item?id=11112763))
 * [Advanced R](http://adv-r.had.co.nz)
 * [R for Data Science](http://r4ds.had.co.nz)
+
+# Packages
+
+* [officer](https://davidgohel.github.io/officer/) — for reading and writing Word and Powerpoint docs
